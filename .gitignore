@@ -1,0 +1,18 @@
+.DS_Store
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+/exports/
+__pycache__/
+*.pyc
+
+# Machine-local signing, product notes and credentials
+/Config/*.local.xcconfig
+/docs/PRODUCT_PLAN.md
+.env
+.env.*
+*.pem
+*.p12
+*.p8
+*.mobileprovision

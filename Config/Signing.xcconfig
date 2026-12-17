@@ -1,0 +1,2 @@
+// Optional per-Mac signing settings. Do not commit the local file.
+#include? "Signing.local.xcconfig"
